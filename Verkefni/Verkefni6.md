@@ -9,6 +9,8 @@
 
 Lokaverkefnið snýr að IoT frumgerðasmíð. Viðfangefni og útfærsla er frjáls en er **háð samþykki kennara** og þarf að uppfylla ákveðna verkþætti (sjá neðar). Verkefnið þarf að vera ykkar eigið og gert er ráð fyrir **sjálfstæðum** vinnubrögðum. Skoðið [Adafruit](https://learn.adafruit.com/category/internet-of-things-iot?guide_page=2&total_count=224&total_verbiage=total+series-) og [Hackster](https://www.hackster.io/iot/projects) fyrir innblástur og hugmyndir. 
 
+> [Eldri nemaverkefni](https://github.com/Verksmidja)
+
 #### Verkþættir sem þarf að uppfylla:
 
 - [ ] IoT búnaður. Unnið er með inntak frá skynjurum og/eða stýringar, sjá [lista af íhlutum](https://github.com/VESM3/IOT/blob/main/Ihlutir.md).
